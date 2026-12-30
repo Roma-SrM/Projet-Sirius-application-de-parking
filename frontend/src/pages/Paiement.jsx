@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { saveCommande } from "../services/api";
 
 export default function Paiement() {
   const location = useLocation();
@@ -35,9 +36,10 @@ export default function Paiement() {
     e.preventDefault();
     setEnCours(true);
     // SIMULATION : plus tard, appel à l'API + Stripe
-    setTimeout(() => {
-      navigate("/confirmation", { state: commande });
-    }, 1000);
+    setTimeout(async () => {
+  const saved = await saveCommande(commande);
+  navigate("/confirmation", { state: saved });
+}, 1000);
   }
 
   return (
