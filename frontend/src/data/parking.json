@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "nom": "Parking Sirius",
+  "adresse": "À compléter",
+  "horaires": "Ouvert 24h/24, 7j/7",
+  "services": ["Bornes électriques", "Vidéosurveillance", "Accès PMR"],
+  "places": [
+    { "type": "voiture", "total": 100, "disponibles": 42 },
+    { "type": "moto", "total": 30, "disponibles": 12 },
+    { "type": "camion", "total": 10, "disponibles": 3 }
+  ]
+}

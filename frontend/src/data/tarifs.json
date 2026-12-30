@@ -1,0 +1,12 @@
+{
+  "ponctuel": [
+    { "type": "voiture", "prix_heure": 2.5, "prix_jour": 18 },
+    { "type": "moto", "prix_heure": 1.2, "prix_jour": 8 },
+    { "type": "camion", "prix_heure": 5, "prix_jour": 35 }
+  ],
+  "abonnements": [
+    { "id": 1, "nom": "Mensuel", "duree_jours": 30, "prix": { "voiture": 90, "moto": 40, "camion": 180 } },
+    { "id": 2, "nom": "Trimestriel", "duree_jours": 90, "prix": { "voiture": 250, "moto": 110, "camion": 500 } },
+    { "id": 3, "nom": "Annuel", "duree_jours": 365, "prix": { "voiture": 900, "moto": 400, "camion": 1800 } }
+  ]
+}
