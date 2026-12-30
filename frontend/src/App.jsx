@@ -12,15 +12,17 @@ export default function App() {
   return (
     <>
       <Navbar />
-      <Routes>
-        <Route path="/" element={<Accueil />} />
-        <Route path="/tarifs" element={<Tarifs />} />
-        <Route path="/reservation" element={<Reservation />} />
-        <Route path="/abonnement" element={<Abonnement />} />
-        <Route path="/paiement" element={<Paiement />} />
-        <Route path="/confirmation" element={<Confirmation />} />
-        <Route path="/mon-espace" element={<MonEspace />} />
-      </Routes>
+      <main>
+        <Routes>
+          <Route path="/" element={<Accueil />} />
+          <Route path="/tarifs" element={<Tarifs />} />
+          <Route path="/reservation" element={<Reservation />} />
+          <Route path="/abonnement" element={<Abonnement />} />
+          <Route path="/paiement" element={<Paiement />} />
+          <Route path="/confirmation" element={<Confirmation />} />
+          <Route path="/mon-espace" element={<MonEspace />} />
+        </Routes>
+      </main>
     </>
   );
 }
