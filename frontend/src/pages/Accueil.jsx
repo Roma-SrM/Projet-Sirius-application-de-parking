@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { getParking } from "../services/api";
+import PlanParking from "../components/PlanParking";
 
 export default function Accueil() {
   const [parking, setParking] = useState(null);
@@ -24,6 +25,8 @@ export default function Accueil() {
           </li>
         ))}
       </ul>
+      <h2>Plan du parking</h2>
+<PlanParking places={parking.places} />
 
       <h2>Services</h2>
       <ul>

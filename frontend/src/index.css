@@ -88,3 +88,31 @@ button:disabled {
   background: #9ca3af;
   cursor: not-allowed;
 }
+/* Parking plan */
+.plan-grille {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.place {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+.place.libre {
+  background: #22c55e;
+}
+
+.place.occupee {
+  background: #9ca3af;
+}
+
+.plan-legende {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
